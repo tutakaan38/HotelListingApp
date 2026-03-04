@@ -1,0 +1,43 @@
+@HotelListing.API_HostAddress = https://localhost:7051
+
+GET {{HotelListing.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{HotelListing.API_HostAddress}}/api/hotels
+
+###
+
+POST {{HotelListing.API_HostAddress}}/api/hotels
+Content-Type: application/json
+
+{
+  "id": 3,
+   "name": "Ocean View",
+   "address": "456 Beach Ave.",
+   "ratings": 4.8
+}
+
+###
+
+@id=0
+DELETE {{HotelListing.API_HostAddress}}/api/hotels/{{id}}
+
+###
+@id=1
+GET {{HotelListing.API_HostAddress}}/api/hotels/{{id}}
+
+###
+
+PUT {{HotelListing.API_HostAddress}}/api/hotels/{{id}}
+Content-Type: application/json
+
+{
+  "id": 10,
+  "name": "test View",
+  "address": "fsbsfsdfds.",
+  "ratings": 4.8
+}
+
+###
